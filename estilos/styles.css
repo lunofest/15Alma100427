@@ -559,7 +559,7 @@ main {
 }
 
 .donde__img {
-    width: 100%;
+    width: 50%;
     height: auto;
     object-fit: cover;
     border-radius: 1em;
